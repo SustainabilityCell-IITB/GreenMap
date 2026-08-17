@@ -332,7 +332,7 @@ export function OsmCampusMap({ active, onReady }) {
       const pin = document.createElement('span');
       pin.className = 'marker-pin';
       const img = document.createElement('img');
-      img.src = `/initiative-icons/${visual.file}`;
+      img.src = `${import.meta.env.BASE_URL}initiative-icons/${visual.file}`;
       img.alt = '';
       img.setAttribute('aria-hidden', 'true');
       pin.append(img);

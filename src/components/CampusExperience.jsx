@@ -5,7 +5,7 @@ import { OsmCampusMap } from './OsmCampusMap';
 /**
  * Orchestrates the two engines:
  *   1. Cesium realistic globe for the hero + orbital descent.
- *   2. The original MapLibre / OpenStreetMap + Supabase map for the campus.
+ *   2. The MapLibre / OpenStreetMap + Supabase map for the campus.
  *
  * The OSM map mounts (hidden, top-down) the moment the descent starts so it can
  * preload. When BOTH the descent has landed and the map is ready, we cross-fade:
@@ -53,7 +53,7 @@ export function CampusExperience() {
       <div className="campus-hud">
         <a className="hud-brand" href={import.meta.env.BASE_URL || '/'} aria-label="GreenMap — back to home">
           <img
-            src="/assets/suscell-logo.svg"
+            src={`${import.meta.env.BASE_URL}assets/suscell-logo.svg`}
             alt="Sustainability Cell IIT Bombay"
             className="hud-logo"
           />

@@ -132,7 +132,7 @@ export function CampusGlobe({ onDescentStart, onDescentComplete }) {
         <div className="hero-content">
           <div className="hero-brand">
       <img
-        src="/assets/suscell-logo.svg"
+        src={`${import.meta.env.BASE_URL}assets/suscell-logo.svg`}
         alt="Sustainability Cell IIT Bombay"
         className="hero-logo"
       />          

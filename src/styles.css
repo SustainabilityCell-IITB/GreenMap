@@ -45,7 +45,7 @@
   --gm-blur: 16px;
 
   --gm-font:         'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --gm-font-display: 'Space Grotesk', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --gm-font-display: 'Anek Latin', 'Inter', ui-sans-serif, system-ui, sans-serif;
 
   font-family: var(--gm-font);
   color: #213a35;
@@ -133,6 +133,7 @@ h1 { margin-bottom: 10px; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1; }
 /* ---------- Hero cover ---------- */
 .hero-cover { position: absolute; inset: 0; z-index: 6; overflow: hidden;
   display: grid; align-content: center; padding: clamp(28px, 7vw, 104px);
+  font-family: 'Anek Latin', 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
   transition: opacity 1000ms var(--gm-ease-io), transform 1100ms var(--gm-ease-io), filter 1000ms ease; }
 .hero-cover.is-lifting { opacity: 0; transform: translateY(-3%) scale(1.04); filter: blur(6px); pointer-events: none; }
 .hero-cover--globe {
